@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+:root{
+    --deep_blue: #16205F;
+    --orange: linear-gradient(to right, #FF9900,#F2CB00);
+    --yellow: #FFF856;
+    --grey: #F9F9F9;
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url("Poppins-Regular.ttf");
+}
+
+button{
+    cursor: pointer;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ------------------------------------ header ------------------------------------------ */
+
+header{
+    border-bottom: 1px solid var(--grey);
+    padding-block: 2px;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img{
+    width: 10%;
+}
+
+header nav{
+    display: flex;
+    gap: 20px;
+}
+
+header a{
+    text-decoration: none;
+    color: gray;
+}
+
+header select{
+    border: none;
+    cursor: pointer;
+    color: grey;
+}
+
+header button{
+    background-color: white;
+    border: 2px solid var(--deep_blue);
+    color: var(--deep_blue);
+    padding: 2px 14px;
+    border-radius: 8px;
+}
