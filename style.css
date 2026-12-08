@@ -22,7 +22,7 @@ button{
 }
 
 .container{
-    max-width: 1200px;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
@@ -107,7 +107,7 @@ header button{
     max-width: 610px;
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 10px;
     z-index: 1;
     border-radius: 0 100px 0 0;
     background-color: white;
@@ -136,10 +136,6 @@ header button{
     align-self: flex-start;
 }
 
-.sec1 .div1 .text button img{
-    width: 15%;
-}
-
 .sec1 .card{
     max-width: 30%;
     gap: 31px;
@@ -158,4 +154,54 @@ header button{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+/* ------------------------------------ sec2 ------------------------------------------ */
+
+.sec2{
+    background-image: var(--orange);
+    padding: 85px 0;
+}
+
+.sec2 .container{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.sec2 .caption{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.sec2 .p1{
+    color: white;
+    font-size: 22px;
+}
+
+.sec2 .p2{
+    max-width: 453px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.sec2 .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.sec2 .card img{
+    width: 60%;
+}
+
+.sec2 .card div{
+    display: flex;
+    align-items: flex-end;
+    color: var(--deep_blue);
+    gap: 10px;
 }
