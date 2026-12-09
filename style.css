@@ -28,7 +28,6 @@ button{
 
 .list{
     display: flex;
-    justify-content: space-between;
 }
 
 /* ------------------------------------ header ------------------------------------------ */
@@ -204,4 +203,48 @@ header button{
     align-items: flex-end;
     color: var(--deep_blue);
     gap: 10px;
+}
+
+/* ------------------------------------ sec3 ------------------------------------------ */
+
+.sec3{
+    padding: 90px 0;
+}
+
+.sec3 .container{
+    display: flex;
+    flex-direction: column;
+    gap: 76px;
+}
+
+.sec3 .caption{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--deep_blue);
+}
+
+.sec3 .caption h1{
+    max-width: 621px;
+}
+
+.sec3 .caption .p1{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.sec3 .caption .p2{
+    max-width: 486px;
+}
+
+.sec3 .card{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.sec3 .card img{
+    width: 25%;
+    background-color: var(--yellow);
+    border-radius: 12px;
 }
